@@ -1,0 +1,6 @@
+docker build -t java-app .
+docker login
+docker login -u name
+
+docker tag java-app name/rep-name:v1
+docker push name/rep-name:v1
